@@ -128,7 +128,7 @@
     if (!t) return { kind: 'creator', name: it ? it.officer : '-', id: it ? it.createdBy : null };
     if (t.receiverId) return { kind: 'user', id: t.receiverId, name: t.receiverName, org: t.receiverOrg, pending: !receiptFor(t.id), transfer: t };
     if (t.receiverName) return { kind: 'external', name: t.receiverName, org: t.receiverOrg, transfer: t };
-    return { kind: 'legacy', name: '-', transfer: t };
+    return { kind: 'legacy', name: 'Tidak tercatat (data lama)', transfer: t };
   }
   function transferBlock(code) {
     var it = item(code);
